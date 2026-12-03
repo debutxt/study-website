@@ -65,7 +65,7 @@ textarea, input, #todo-list .todo-body > span, .user-text { text-transform: none
 #desktop {
   position: fixed;
   inset: var(--menubar-h) 0 0 0;
-  background: var(--white) url("images/background.png") center / cover no-repeat;
+  background: var(--white) url("assets/background.png") center / cover no-repeat;
   user-select: none;
   overflow: hidden;
 }
